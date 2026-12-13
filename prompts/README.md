@@ -42,6 +42,7 @@ Complete and original AI conversation exports will be maintained in this folder 
 ## Chatgpt Conversation
 
 
+
 MongoDB Connected Successfully!
 
 &#x20;🎉
@@ -54,6 +55,26 @@ Great! Your Event Ticket Booking System backend is now connected to MongoDB Atla
 
 1. **Start backend** – keep the terminal running on port `5000`.
 2. **Start frontend** – open another VS Code terminal:
+
+```
+cd frontend
+npm install
+npm run dev
+```
+
+3\. Open [Event Ticket Booking System](http://localhost:5173?utm_source=chatgpt.com).
+
+4\. Test these features:
+
+- Register and login.
+- View available events.
+- Book tickets.
+- Check My Bookings.
+- Cancel a booking.
+
+**Important:** Keep your `.env` file private and never upload it to GitHub.
+
+Next, I can help you test the complete booking flow step by step.rminal:
 
 ```
 cd frontend
